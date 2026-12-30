@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">IT2205 Lab 01</string>
+    <string name="label_greeting_default">Xin chào sinh viên EAUT</string>
+    <string name="hint_student_name">Nhập họ và tên</string>
+    <string name="hint_student_id">Nhập mã sinh viên (VD: 23DC12345)</string>
+    <string name="btn_greet">Chào</string>
+    <string name="err_empty_name">Vui lòng nhập họ và tên.</string>
+    <string name="err_empty_id">Vui lòng nhập mã sinh viên.</string>
+    <string name="err_invalid_id">Mã sinh viên không hợp lệ (chỉ gồm chữ/số, 5–15 ký tự).</string>
+    <string name="greeting_format">Xin chào %1$s (MSSV: %2$s)!</string>
+</resources>
